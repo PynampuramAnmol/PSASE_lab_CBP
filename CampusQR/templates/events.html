@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Events</h2>
+
+<ul>
+{% for e in events %}
+  <li>
+    {{ e["title"] }} - {{ e["date"] }} - {{ e["venue"] }}
+    <a href="/seats/{{ e['event_id'] }}">View Seats</a>
+  </li>
+{% endfor %}
+</ul>
+
+</body>
+</html>

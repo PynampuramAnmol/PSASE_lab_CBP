@@ -1,0 +1,14 @@
+<h2>Admin Dashboard</h2>
+
+<form method="post" action="/admin/add_event">
+  <input name="title" placeholder="Event Title">
+  <input type="date" name="date">
+  <input name="venue" placeholder="Venue">
+  <button>Add Event</button>
+</form>
+
+<ul>
+{% for e in events %}
+  <li>{{ e[1] }} - {{ e[2] }} - {{ e[3] }}</li>
+{% endfor %}
+</ul>

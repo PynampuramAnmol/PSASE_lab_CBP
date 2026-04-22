@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Seats</h2>
+
+<ul>
+{% for s in seats %}
+  <li>
+    Seat {{ s["seat_id"] }} - {{ s["status"] }}
+    {% if s["status"] != "Booked" %}
+      <a href="/book/{{ s['seat_id'] }}">Book</a>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
